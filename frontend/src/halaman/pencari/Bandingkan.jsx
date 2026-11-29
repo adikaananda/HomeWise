@@ -166,7 +166,7 @@ export default function Bandingkan() {
         deskripsi="Lihat kandidat berdampingan. Nilai terbaik di setiap kriteria ditandai."
         aksi={ids && <Tombol varian="sekunder" ke="/app/bandingkan">Ganti pilihan</Tombol>}
       />
-      {!ids ? <PemilihProperti /> : memuat ? <KerangkaHalaman /> : galat ? <GalatMuat galat={galat} onCobaLagi={muatUlang} /> : <TabelBanding daftar={data} onPilih={pilih} proses={proses} />}
+      {!ids ? <PemilihProperti /> : memuat ? <KerangkaHalaman /> : galat ? <GalatMuat galat={galat} onCobaLagi={muatUlang} /> : !data ? <KerangkaHalaman /> : <TabelBanding daftar={data} onPilih={pilih} proses={proses} />}
     </>
   );
 }
