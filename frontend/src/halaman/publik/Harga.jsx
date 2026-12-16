@@ -22,10 +22,10 @@ const PAKET = [
   },
   {
     nama: "Laporan Lengkap",
-    harga: rupiah(49000),
+    harga: "Rp49–249 rb",
     satuan: "per properti",
     deskripsi:
-      "Harga pilot Denpasar–Badung. Harga normal Rp249.000 per properti.",
+      "Harga pilot Rp49.000 (Denpasar–Badung), harga normal Rp249.000.",
     fitur: [
       "Semua fitur Ringkasan Lokasi",
       "Analisis AI foto survei",
@@ -52,7 +52,8 @@ const PAKET = [
     nama: "Inspeksi Profesional",
     harga: rupiah(750000),
     satuan: "per kunjungan",
-    deskripsi: "Validasi temuan AI oleh mitra analis di lokasi.",
+    deskripsi:
+      "Validasi oleh mitra analis di lokasi. Termasuk ±Rp255.000 komisi rujukan HomeWise.",
     fitur: [
       "Termasuk Laporan Lengkap",
       "Pemeriksaan langsung oleh analis",
@@ -121,9 +122,8 @@ export default function Harga() {
             className="teks-mini teks-redup"
             style={{ textAlign: "center", marginTop: 24 }}
           >
-            Pembeli & investor: Rp49.000–Rp249.000 per laporan. Untuk kemitraan
-            bank (data risiko agunan KPR) dan mitra inspeksi, hubungi tim
-            HomeWise.
+            Untuk kemitraan bank (data risiko agunan KPR) dan mitra inspeksi,
+            hubungi tim HomeWise.
           </p>
         </div>
       </section>
