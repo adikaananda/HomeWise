@@ -22,7 +22,7 @@ const PAKET = [
   },
   {
     nama: "Laporan Lengkap",
-    harga: "Rp49–249 rb",
+    harga: "Rp49–249",
     satuan: "per properti",
     deskripsi:
       "Harga pilot Rp49.000 (Denpasar–Badung), harga normal Rp249.000.",
